@@ -17,7 +17,7 @@ Source for the official website of **ROOT Lab (보안통신 연구실)** — *Ro
 | `publications.html` | Publications and patents |
 | `projects.html` | Funded research projects |
 | `gallery.html` | Lab photos |
-| `contact.html` | Contact information and location (Michael Hall T710) |
+| `contact.html` | Contact information and location (lab: Dasol Hall D239) |
 | `404.html` | Not-found page |
 | `styles.css` | Shared visual system, Latin Modern web fonts, responsive layout |
 | `assets/img/` | Emblem, logo lockups, hero image, figures |
